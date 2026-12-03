@@ -659,6 +659,8 @@ addEventListener('keydown',e=>{
 addEventListener('keyup',e=>{if(typing(e))return;if(isL(e.key))keys.l=false;if(isR(e.key))keys.r=false});
 function hold(b,k){const on=e=>{e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(_){}keys[k]=true},off=()=>keys[k]=false;b.addEventListener('pointerdown',on);b.addEventListener('pointerup',off);b.addEventListener('pointerleave',off);b.addEventListener('pointercancel',off)}
 addEventListener('contextmenu',e=>{if(!typing(e))e.preventDefault()});
+addEventListener('selectstart',e=>{if(!typing(e))e.preventDefault()});
+document.querySelectorAll('.pad button').forEach(b=>b.addEventListener('touchstart',e=>{e.preventDefault()},{passive:false}));
 hold($('bl'),'l');hold($('br'),'r');
 function turboGo(){if(!st||!st.run||paused||st.done||st.turbo<1||st.tOn>0||st.cd>0)return;st.turbo=0;st.tOn=2.6;SFX.pw();tone(180,.6,'sawtooth',.06,0,3);buzz([20,20,20,20,60]);say('🚀 TURBO!',1)}
 $('bt').addEventListener('pointerdown',e=>{e.preventDefault();turboGo()});
