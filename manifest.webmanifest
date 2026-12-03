@@ -1,0 +1,19 @@
+{
+  "name": "Forklift Şişe Avı: Sevkiyat Ustası",
+  "short_name": "Forklift",
+  "description": "Siparişi doğru, hızlı ve devirmeden yükle! Koli istifleme ve sevkiyat oyunu.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#14181d",
+  "theme_color": "#f5c400",
+  "lang": "tr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
